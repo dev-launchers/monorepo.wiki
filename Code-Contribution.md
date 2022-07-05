@@ -6,7 +6,7 @@ Before you start contributing, you're going to need a few things:
     - [Visual Studio Code](https://code.visualstudio.com/) **VS Code is recommended due to the extensions provided**
 
 - **Package Manager:**
-    - [Yarn](https://yarnpkg.com/getting-started/install) **Yarn has to be used when installing new dependencies**
+    - [Yarn](https://classic.yarnpkg.com/en/docs/install) **Yarn has to be used when installing new dependencies**
 
 - **Communication:**
     - While it may be obvious, you're going to need a GitHub account.
