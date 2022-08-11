@@ -32,7 +32,7 @@ then navigate to its `package.json` file and change the attribute `name` from ``
 
 3. Add your app as a dependency to devlaunchers website app (with the same exact name you provided in step 2)
 ```
-yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]@0.1.0
+yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]@'workspace:^'
 ```
 
 4. Let `@devlaunchers/platform_website` app transpile pages coming from your app by going to `next.config.js` inside apps/platform__website folder (use the same exact name you provided in step 2)
